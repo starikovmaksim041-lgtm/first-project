@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div class = 'content'></div>
+    <script>
+        const contentEl = document.querySelector('.content')
+        for(let i=1; i<=34; i++){
+            const h2El = document.createElement('h2')
+            h2El.textContent = `${i} заголовок страницы`
+            contentEl.append(h2El)
+        }
+
+
+    </script>
+</body>
+</html>
